@@ -1,0 +1,4 @@
+name: net-monitor
+version: 0.4.0
+description: Local macOS remote-control monitor (inbound/outbound SSH, VNC/Screen Sharing, Hermes remote access, UURemote, ToDesk, RustDesk, WireGuard, cloudflared), real CPU/memory pressure analysis, safe-to-close recommendations, and Hermes Agent diagnostic tool.
+author: zhihu2026
