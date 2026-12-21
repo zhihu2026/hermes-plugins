@@ -7,6 +7,7 @@
 | 插件目录 | 版本 | 平台 | 说明 |
 |---|---|---|---|
 | [`net-monitor`](./net-monitor/) | `0.4.0` | macOS | Hermes Desktop 底部状态栏双向远程控制监控（SSH / VNC / Hermes 远程接入 / 常见远控软件）、真实 CPU/内存压力分析、安全关闭建议与只读工具 `net_monitor_inspect` |
+| [`session-auto-name`](./session-auto-name/) | `2.0.0` | 跨平台 | 基于 Hermes 辅助小模型（`auxiliary.title_generation`）的会话自动结构化命名插件，支持多 Profile、隐私脱敏、手动命名保护与长期会话防抖 |
 
 ## 目录规范
 

@@ -1,0 +1,7 @@
+name: session-auto-name
+version: 2.0.0
+author: zhihu2026
+description: 自动为 Hermes 会话生成结构化标题（支持多 profile 与辅助小模型，严格保护手动命名与隐私）。
+provides_hooks:
+  - post_llm_call
+provides_tools: []
