@@ -43,8 +43,9 @@ chmod +x install.sh && ./install.sh
 ```
 
 安装完成后：
-1. 如本机 Gateway 正在运行，执行 `hermes gateway restart` 挂载后端接口与 `net_monitor_inspect` 工具；
-2. 在 Hermes Desktop 中按 `⌘K` → 运行 **`Reload desktop plugins`**，底部状态栏右侧即出现实时监控芯片，点击即可展开管理弹窗。
+1. 如本机 Gateway 正在运行，执行 `hermes gateway restart` 挂载后端接口与 `net_monitor_inspect` 工具；若 `hermes dashboard` 作为独立服务运行，也需重启对应 dashboard 服务；
+2. 若本机启用了多 profile 托管（`~/.hermes/profiles/*`），`install.sh` 会自动为所有子 profile 同步安装并启用后端，避免切到子 profile 时报 `404: Plugin not found`；
+3. 在 Hermes Desktop 中按 `⌘K` → 运行 **`Reload desktop plugins`**，底部状态栏右侧即出现实时监控芯片，点击即可展开管理弹窗。
 
 ## 卸载
 
